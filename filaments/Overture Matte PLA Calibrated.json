@@ -1,0 +1,20 @@
+{
+  "compatible_printers": [
+    "Prusa MINIIS 0.4 nozzle"
+  ],
+  "enable_pressure_advance": [
+    "1"
+  ],
+  "extends": "_shared/PLA.json",
+  "filament_settings_id": [
+    "Overture Matte PLA Calibrated"
+  ],
+  "from": "User",
+  "inherits": "Overture Matte PLA @System",
+  "is_custom_defined": "0",
+  "name": "Overture Matte PLA Calibrated",
+  "pressure_advance": [
+    "0.2"
+  ],
+  "version": "2.3.1.10"
+}

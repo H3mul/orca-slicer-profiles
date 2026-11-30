@@ -1,0 +1,14 @@
+{
+  "extends": "_shared/PLA.json",
+  "filament_extruder_variant": [
+    "Direct Drive Standard",
+    "Direct Drive High Flow"
+  ],
+  "filament_settings_id": [
+    "Snapmaker SnapSpeed PLA"
+  ],
+  "from": "User",
+  "inherits": "Snapmaker PLA SnapSpeed @U1",
+  "name": "Snapmaker SnapSpeed PLA",
+  "version": "2.4.0.22"
+}

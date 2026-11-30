@@ -1,0 +1,25 @@
+{
+  "extends": null,
+  "filament_flow_ratio": [
+    "1.05"
+  ],
+  "filament_retraction_speed": [
+    "25"
+  ],
+  "filament_settings_id": [
+    "Duramic 3D TPU"
+  ],
+  "from": "User",
+  "inherits": "Prusa Generic TPU @MINIIS",
+  "is_custom_defined": "0",
+  "name": "Duramic 3D TPU",
+  "nozzle_temperature": [
+    "215"
+  ],
+  "sheet_overrides": {
+    "hot_plate_temp_initial_layer": [
+      "55"
+    ]
+  },
+  "version": "2.3.0.0"
+}

@@ -1,0 +1,7 @@
+{
+  "cool_plate_temp": ["68"],
+  "cool_plate_temp_initial_layer": ["68"],
+  "name": "PETG",
+  "textured_plate_temp": ["60"],
+  "textured_plate_temp_initial_layer": ["65"]
+}

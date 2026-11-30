@@ -1,0 +1,13 @@
+{
+  "nozzle": "0.4",
+  "renames": {"Snapmaker PLA SnapSpeed Base": "Snapmaker SnapSpeed PLA", "Snapmaker PLA SnapSpeed": "Snapmaker SnapSpeed PLA"},
+  "classes": ["PETG", "PLA"],
+  "sheets": ["cool", "eng", "hot", "textured", "supertack", "textured_cool"],
+  "bounds": {
+    "PLA":  {"cool_plate_temp": [45, 55], "textured_plate_temp": [35, 65]},
+    "PETG": {"cool_plate_temp": [60, 75], "textured_plate_temp": [50, 85]}
+  },
+  "initial_layer_max_extra": 10,
+  "wipe_keys": ["print_host", "print_host_webui", "printhost_apikey", "printhost_password", "printhost_user", "printhost_cafile"],
+  "secret_key_regex": "api_?key|passw|token|secret|credential"
+}
