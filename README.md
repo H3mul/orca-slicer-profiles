@@ -62,6 +62,22 @@ equal the inherited value. A preset saved by Orca from a materialized file round
 disappear, changed ones become overrides. Presets for any nozzle other than `policy.json:nozzle` (0.4) are skipped, judged by the size in the name, system parent or compatible printers; generic presets with no size are kept. Machine and process presets get secrets wiped. `*.info`, `_local/`
 (Spooler's generated bundle), `sync_state` and hidden dirs are ignored.
 
+## Adding a new filament
+
+1. **Orca:** copy the closest existing preset (Save as copy) and name it `<Vendor> <Filament> <Plastic>`, e.g.
+   `Acme Silk PLA`. The name is the repo file name. Set temps, density and diameter from the Spoolman record and
+   change only what differs.
+2. **Ingest just that file** (intake overwrites same-named store files, so don't point it at the whole Orca dir):
+   ```
+   mkdir -p unsorted/new/filament
+   cp "<orca user dir>/filament/Acme Silk PLA.json" unsorted/new/filament/
+   python3 tools/intake.py unsorted/new
+   python3 tools/lint.py
+   ```
+3. Review `git diff` and commit. Intake sets `extends` and keeps only sheet-temp differences as `sheet_overrides`;
+   other keys from the copy are stored as-is (no general key dedupe yet).
+4. **Deploy back:** `python3 tools/materialize.py`, then copy `build/` into Orca's user dir (see Manual deploy).
+
 ## Lint (CI, every push and PR)
 
 `tools/lint.py` fails on:
